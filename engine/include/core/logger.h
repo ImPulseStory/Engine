@@ -1,7 +1,3 @@
-//
-// Created by klimo on 30.11.2026.
-//
-
 #ifndef ENGINE_LOGGER_H
 #define ENGINE_LOGGER_H
 
@@ -18,6 +14,5 @@ class logger {
 
         }
 };
-ß
 
 #endif //ENGINE_LOGGER_H
