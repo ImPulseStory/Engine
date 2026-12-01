@@ -2,5 +2,9 @@
 #include <iostream>
 
 int main() {
-    info("Hello World");
+    info("initialization Engine");
+    warning("Not started shaders for Game");
+    error("Engine crashed!");
+
+
 }
