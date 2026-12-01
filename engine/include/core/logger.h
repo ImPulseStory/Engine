@@ -5,13 +5,10 @@
 class logger {
     public:
         void info(std::string message) {
-
         }
         void warning(std::string message) {
-
         }
         void error(std::string message) {
-
         }
 };
 
