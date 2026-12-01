@@ -1,6 +1,6 @@
 #ifndef ENGINE_LOGGER_H
 #define ENGINE_LOGGER_H
-
+#include <string>
 
 class logger {
     public:
