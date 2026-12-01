@@ -2,11 +2,11 @@
 #include <iostream>
 
 void info(std::string message) {
-    std::cout << "[INFO] " << message;
+    std::cout << "[INFO] " << message << std::endl;
 }
 void warning(std::string message) {
-    std::cout << "[WARNING] " << message;
+    std::cout << "[WARNING] " << message << std::end;
 }
 void error(std::string message) {
-    std::cout << "[ERROR] " << message;
+    std::cout << "[ERROR] " << message << std::end;
 }
