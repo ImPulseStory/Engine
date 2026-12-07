@@ -8,5 +8,4 @@ int main() {
     warning("Not started shaders for Game");
     error("Engine crashed!");
     std::cout << "Stopping log" << std::endl;
-
 }
